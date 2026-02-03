@@ -1,0 +1,7 @@
+newmtl material_0
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 1
+map_Kd results_32073b2e811544a389f409a4549c5353.jpg
